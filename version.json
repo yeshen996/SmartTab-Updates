@@ -1,19 +1,19 @@
-```json
-{
-  "latestVersion": {
-    "version": "1.1.0",
-    "versionCode": 110,
-    "releaseDate": "2024-12-24T10:00:00Z",
-    "downloadUrl": "https://github.com/YOUR_USERNAME/SmartTab-Releases/releases/download/v1.1.0/SmartTab_v1.1.0.dll",
-    "fileSize": 4194304,
-    "md5": "请替换为实际MD5值",
-    "title": "SmartTab v1.1.0 - 在线更新版",
-    "description": "新增在线自动更新功能",
-    "changelog": "# SmartTab v1.1.0\n\n## 新功能\n- 在线自动更新\n- 保存路径记忆\n\n## 优化\n- DLL独立合并",
-    "forceUpdate": false,
-    "minVersionCode": 100
+﻿{
+  "LatestVersion": {
+    "Version": "1.1.0",
+    "VersionCode": 110,
+    "ReleaseDate": "2026-07-30",
+    "Title": "V1.1.0版本更新",
+    "Description": "",
+    "ForceUpdate": false,
+    "MinVersionCode": 100,
+    "Changelog": "v1.1.0 ：\r\n1.增加table格式表格导入链接功能，可选择是否链接原表格，更新或反向更新EXCEL文件；\r\n2.优化Table格式导入表格后的列宽尺寸适配。",
+    "FileSize": 4445184, "MD5": "ea6939256b22c48585fb631c4897705d",
+    "DownloadSources": [
+      { "Name": "Gitee", "Url": "https://gitee.com/yeshen996/SmartTab-Updates/raw/master/CAD2Excel_Merged.dll", "Priority": 1, "Region": "CN" },
+      { "Name": "jsDelivr_CDN", "Url": "https://cdn.jsdelivr.net/gh/yeshen996/SmartTab-Updates@main/CAD2Excel_Merged.dll", "Priority": 2, "Region": "CN" },
+      { "Name": "GitHub", "Url": "https://raw.githubusercontent.com/yeshen996/SmartTab-Updates/main/CAD2Excel_Merged.dll", "Priority": 3, "Region": "GLOBAL" }
+    ]
   },
-  "updateServerUrl": "https://github.com/YOUR_USERNAME/SmartTab-Releases",
-  "checkUpdateUrl": "https://raw.githubusercontent.com/yeshen996/SmartTab-Updates/main/version.json"
+  "DisabledVersions": [], "DisableMessage": ""
 }
-```

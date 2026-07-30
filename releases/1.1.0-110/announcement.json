@@ -1,0 +1,9 @@
+﻿{
+  "Id": "3c375c428bba4ccd95fd854b5ecd3169",
+  "Version": "1.1.0",
+  "VersionCode": 110,
+  "Title": "V1.1.0版本更新",
+  "Description": "",
+  "Changelog": "v1.1.0 ：\r\n1.增加table格式表格导入链接功能，可选择是否链接原表格，更新或反向更新EXCEL文件；\r\n2.优化Table格式导入表格后的列宽尺寸适配。",
+  "Status": "已发布"
+}
