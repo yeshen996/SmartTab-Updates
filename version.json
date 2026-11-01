@@ -1,14 +1,14 @@
 ﻿{
   "LatestVersion": {
-    "Version": "1.1.0",
-    "VersionCode": 110,
-    "ReleaseDate": "2026-07-30",
-    "Title": "V1.1.0版本更新",
+    "Version": "1.2.0",
+    "VersionCode": 120,
+    "ReleaseDate": "2026-11-02",
+    "Title": "功能更新",
     "Description": "",
     "ForceUpdate": false,
     "MinVersionCode": 100,
-    "Changelog": "v1.1.0 ：\r\n1.增加table格式表格导入链接功能，可选择是否链接原表格，更新或反向更新EXCEL文件；\r\n2.优化Table格式导入表格后的列宽尺寸适配。",
-    "FileSize": 4445184, "MD5": "ea6939256b22c48585fb631c4897705d",
+    "Changelog": "1. EA指令完善，可以选择多个dwg文件，批量自动导出图纸中的所有表格；\r\n2. 修复了一些稳定性bug；",
+    "FileSize": 4472320, "MD5": "c297ed823dd5c439a8d05ea027adea6b",
     "DownloadSources": [
       { "Name": "Gitee", "Url": "https://gitee.com/yeshen996/SmartTab-Updates/raw/master/CAD2Excel_Merged.dll", "Priority": 1, "Region": "CN" },
       { "Name": "jsDelivr_CDN", "Url": "https://cdn.jsdelivr.net/gh/yeshen996/SmartTab-Updates@main/CAD2Excel_Merged.dll", "Priority": 2, "Region": "CN" },

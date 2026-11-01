@@ -1,0 +1,19 @@
+﻿{
+  "LatestVersion": {
+    "Version": "1.2.0",
+    "VersionCode": 120,
+    "ReleaseDate": "2026-11-02",
+    "Title": "功能更新",
+    "Description": "",
+    "ForceUpdate": false,
+    "MinVersionCode": 100,
+    "Changelog": "1. EA指令完善，可以选择多个dwg文件，批量自动导出图纸中的所有表格；\r\n2. 修复了一些稳定性bug；",
+    "FileSize": 4472320, "MD5": "c297ed823dd5c439a8d05ea027adea6b",
+    "DownloadSources": [
+      { "Name": "Gitee", "Url": "https://gitee.com/yeshen996/SmartTab-Updates/raw/master/CAD2Excel_Merged.dll", "Priority": 1, "Region": "CN" },
+      { "Name": "jsDelivr_CDN", "Url": "https://cdn.jsdelivr.net/gh/yeshen996/SmartTab-Updates@main/CAD2Excel_Merged.dll", "Priority": 2, "Region": "CN" },
+      { "Name": "GitHub", "Url": "https://raw.githubusercontent.com/yeshen996/SmartTab-Updates/main/CAD2Excel_Merged.dll", "Priority": 3, "Region": "GLOBAL" }
+    ]
+  },
+  "DisabledVersions": [], "DisableMessage": ""
+}

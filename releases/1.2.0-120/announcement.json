@@ -1,0 +1,9 @@
+﻿{
+  "Id": "dad18d6cde6e46c48e10ab461bf95d70",
+  "Version": "1.2.0",
+  "VersionCode": 120,
+  "Title": "功能更新",
+  "Description": "",
+  "Changelog": "1. EA指令完善，可以选择多个dwg文件，批量自动导出图纸中的所有表格；\r\n2. 修复了一些稳定性bug；",
+  "Status": "已发布"
+}
