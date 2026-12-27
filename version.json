@@ -1,19 +1,40 @@
-﻿{
+{
   "LatestVersion": {
     "Version": "1.3.0",
     "VersionCode": 130,
-    "ReleaseDate": "2026-12-14",
-    "Title": "v1.3.0正式版更新",
+    "ReleaseDate": "2026-12-27",
+    "Title": "v1.3.0 更新",
     "Description": "",
     "ForceUpdate": false,
-    "MinVersionCode": 100,
-    "Changelog": "1. 新增顶部菜单（感谢高瑜建议）；\r\n2. 优化性能和稳定性；\r\n3. 完善设置项内容；\r\n4. 修复稳定性bug；",
-    "FileSize": 4495360, "MD5": "6d56454329be5e2967fa9be4a909eca9",
+    "MinVersionCode": 0,
+    "Changelog": "v1.3.0：支持顶部菜单、后台无感静默下载更新与完整存量授权兼容。",
+    "FileSize": 4499968,
+    "MD5": "4067ded8fa76f161a9e89520361a4b23",
+    "Sha256": "a06395e1ec06cf14c8c114819d702191aee2fb968b3b63352249d16e4cc96e2c",
+    "DownloadUrl": "https://gitee.com/yeshen996/smart-tab-releases/releases/download/v1.3.0/CAD2Excel_Merged.dll",
     "DownloadSources": [
-      { "Name": "Gitee", "Url": "https://gitee.com/yeshen996/SmartTab-Updates/raw/master/CAD2Excel_Merged.dll", "Priority": 1, "Region": "CN" },
-      { "Name": "jsDelivr_CDN", "Url": "https://cdn.jsdelivr.net/gh/yeshen996/SmartTab-Updates@main/CAD2Excel_Merged.dll", "Priority": 2, "Region": "CN" },
-      { "Name": "GitHub", "Url": "https://raw.githubusercontent.com/yeshen996/SmartTab-Updates/main/CAD2Excel_Merged.dll", "Priority": 3, "Region": "GLOBAL" }
+      {
+        "Name": "Gitee",
+        "Url": "https://gitee.com/yeshen996/smart-tab-releases/releases/download/v1.3.0/CAD2Excel_Merged.dll",
+        "Priority": 1,
+        "Region": "CN"
+      },
+      {
+        "Name": "jsDelivr_CDN",
+        "Url": "https://cdn.jsdelivr.net/gh/yeshen996/SmartTab-Updates@main/CAD2Excel_Merged.dll",
+        "Priority": 2,
+        "Region": "CN"
+      },
+      {
+        "Name": "GitHub",
+        "Url": "https://github.com/yeshen996/SmartTab-Updates/releases/download/v1.3.0/CAD2Excel_Merged.dll",
+        "Priority": 3,
+        "Region": "GLOBAL"
+      }
     ]
   },
-  "DisabledVersions": [], "DisableMessage": ""
+  "AppDisabled": false,
+  "DisabledVersions": [],
+  "DisableMessage": "",
+  "Announcements": []
 }
